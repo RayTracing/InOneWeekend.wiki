@@ -1,1 +1,1 @@
-Welcome to the raytracinginoneweekend wiki!
+- [[Implementations in Other Languages]]
