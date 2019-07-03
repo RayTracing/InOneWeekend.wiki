@@ -1,1 +1,3 @@
 - **Kotlin** -- https://github.com/time4tea/raytrace-in-a-weekend-kotlin
+- **Rust** -- https://github.com/Nelarius/weekend-raytracer-rust
+- **Zig** -- https://github.com/Nelarius/weekend-raytracer-zig
